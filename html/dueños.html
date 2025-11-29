@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="keywords" content="CSS, HTML, JS, Mascotas">
+    <meta name="description" content="Registro de mascotas">
+    <meta name="Autor" content="Maria Zabala">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestión de Dueños</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+    <header class="encabezado">
+        <h1>Gestión de Dueños</h1>
+    </header>
+
+    <main class="contenedorprincipal">
+
+        <a href="../index.html" class="botonvolver">Volver al Menú</a>
+
+        <section class="formulariodueños">
+            <h2>Registrar Dueño</h2>
+
+            <form id="formularioDueños">
+
+                <label for="identificacionDueño">Identificación</label>
+                <input type="text" id="identificacionDueño" required>
+
+                <label for="nombreDueño">Nombre completo</label>
+                <input type="text" id="nombreDueño" required>
+
+                <label for="correoDueño">Correo electrónico</label>
+                <input type="text" id="correoDueño" required>
+
+                <label for="telefonoDueño">Teléfono</label>
+                <input type="text" id="telefonoDueño">
+
+                <label for="direccionDueño">Dirección</label>
+                <input type="text" id="direccionDueño">
+
+                <div class="contenedorbotones">
+                    <button type="submit" class="botonguardar">Guardar</button>
+
+                    <button type="button" class="botonconsultar" id="btnConsultarDueño">Consultar</button>
+
+                    <button type="button" class="botonactualizar" id="btnActualizarDueño">Actualizar</button>
+
+                    <button type="button" class="botoneliminar" id="btnEliminarDueño">Eliminar</button>
+                </div>
+            </form>
+        </section>
+
+    </main>
+
+    <script src="../js/dueños.js"></script>
+
+</body>
+
+</html>

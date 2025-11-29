@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="keywords" content="CSS, HTML, JS, Mascotas">
+    <meta name="description" content="Registro de mascotas">
+    <meta name="Autor" content="Maria Zabala">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestion de Mascotas</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+    <header class="encabezado">
+        <h1>Gestión de Mascotas</h1>
+    </header>
+
+    <main class="contenedorprincipal">
+
+        <a href="../index.html" class="botonvolver">Volver al Menu</a>
+
+        <section class="formulariomascotas">
+            <h2>Registrar Mascota</h2>
+
+            <form id="formularioMascotas">
+
+                <label for="identificacionMascota">Identificacion</label>
+                <input type="text" id="identificacionMascota" required>
+
+                <label for="nombreMascota">Nombre</label>
+                <input type="text" id="nombreMascota" required>
+
+                <label for="tipoMascota">Tipo de mascota</label>
+
+                <select id="tipoMascota" required>
+                    <option value="">Selecione</option>
+                    <option value="Perro">Perro</option>
+                    <option value="Gato">Gato</option>
+                    <option value="Ave">Ave</option>
+                    <option value="Reptil">Reptil</option>
+                    <option value="Otro">Otro</option>
+                </select>
+
+                <label for="fechaNacimiento">Fecha de nacimiento</label>
+                <input type="date" id="fechaNacimiento" required>
+
+                <label for="dueñoMascota">Dueño asignado</label>
+                <select id="dueñoMascota" required>
+                </select>
+
+                <div class="contenedorbotones">
+                    <button type="submit" class="botonguardar">Guardar</button>
+
+                    <button type="button" class="botonconsultar" id="btnConsultarMascota">Consultar</button>
+
+                    <button type="button" class="botonactualizar" id="btnActualizarMascota">Actualizar</button>
+                    
+                    <button type="button" class="botoneliminar" id="btnEliminarMascota">Eliminar</button>
+                </div>
+
+
+            </form>
+        </section>
+
+    </main>
+
+    <script src="../js/mascotas.js"></script>
+
+</body>
+
+</html>
